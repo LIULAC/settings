@@ -1,0 +1,58 @@
+{
+    "carModels": [
+    ],
+    "deviceParams": {
+        "constForceExtraMode": 0,
+        "equalizerGain1": 100,
+        "equalizerGain2": 100,
+        "equalizerGain3": 100,
+        "equalizerGain4": 100,
+        "equalizerGain5": 100,
+        "equalizerGain6": 100,
+        "forceFeedbackMaping": "\u0000\u0000\u0014\u0014((<<PP\u0000d",
+        "gameForceFeedbackFilter": 50,
+        "gameForceFeedbackReversal": false,
+        "gameForceFeedbackStrength": 100,
+        "gearJoltLevel": 2,
+        "initialSpeedDependentDamping": 0,
+        "maximumGameSteeringAngle": 900,
+        "maximumSteeringAngle": 900,
+        "maximumSteeringSpeed": 200,
+        "maximumTorque": 100,
+        "mechanicalDamper": 0,
+        "mechanicalFriction": 0,
+        "mechanicalSpringStrength": 0,
+        "naturalInertiaV2": 100,
+        "safeDrivingEnabled": false,
+        "safeDrivingMode": 2,
+        "setGameDampingValue": 0,
+        "setGameFrictionValue": 0,
+        "setGameInertiaValue": 0,
+        "setGameSpringValue": 0,
+        "softLimitGameForceStrength": 20,
+        "softLimitStiffness": 100,
+        "softLimitStrength": 100,
+        "speedDependentDamping": 0,
+        "version": 2
+    },
+    "deviceType": "Motor",
+    "devices": [
+        "R3"
+    ],
+    "gameId": -1,
+    "games": {
+        "24": {
+            "cars": [
+            ]
+        }
+    },
+    "id": "2376c43f-9dec-4338-a16f-2b652d7d10e3",
+    "isOfficial": false,
+    "lastModified": "2026-02-16T19:27:23",
+    "name": "BeamNG",
+    "tags": [
+        "R3",
+        "BeamNG.drive"
+    ],
+    "version": 4
+}

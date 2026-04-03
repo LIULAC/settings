@@ -1,0 +1,58 @@
+{
+    "carModels": [
+    ],
+    "deviceParams": {
+        "constForceExtraMode": 30,
+        "equalizerGain1": 200,
+        "equalizerGain2": 250,
+        "equalizerGain3": 50,
+        "equalizerGain4": 250,
+        "equalizerGain5": 200,
+        "equalizerGain6": 20,
+        "forceFeedbackMaping": "\u0000\u0000\u0014\u0014((<<PP\u0000d",
+        "gameForceFeedbackFilter": 50,
+        "gameForceFeedbackReversal": false,
+        "gameForceFeedbackStrength": 100,
+        "gearJoltLevel": 3,
+        "initialSpeedDependentDamping": 0,
+        "maximumGameSteeringAngle": 360,
+        "maximumSteeringAngle": 360,
+        "maximumSteeringSpeed": 30,
+        "maximumTorque": 100,
+        "mechanicalDamper": 10,
+        "mechanicalFriction": 10,
+        "mechanicalSpringStrength": 0,
+        "naturalInertiaV2": 200,
+        "safeDrivingEnabled": false,
+        "safeDrivingMode": 2,
+        "setGameDampingValue": 0,
+        "setGameFrictionValue": 0,
+        "setGameInertiaValue": 0,
+        "setGameSpringValue": 0,
+        "softLimitGameForceStrength": 20,
+        "softLimitStiffness": 278,
+        "softLimitStrength": 100,
+        "speedDependentDamping": 0,
+        "version": 2
+    },
+    "deviceType": "Motor",
+    "devices": [
+        "R3"
+    ],
+    "gameId": -1,
+    "games": {
+        "51": {
+            "cars": [
+            ]
+        }
+    },
+    "id": "b644789b-1d1f-4f96-b2a9-a7d1c0876988",
+    "isOfficial": false,
+    "lastModified": "2026-03-17T06:58:24",
+    "name": "ac EVO",
+    "tags": [
+        "R3",
+        "Assetto Corsa Evo"
+    ],
+    "version": 4
+}

@@ -1,0 +1,58 @@
+{
+    "carModels": [
+    ],
+    "deviceParams": {
+        "constForceExtraMode": 0,
+        "equalizerGain1": 110,
+        "equalizerGain2": 120,
+        "equalizerGain3": 100,
+        "equalizerGain4": 70,
+        "equalizerGain5": 70,
+        "equalizerGain6": 20,
+        "forceFeedbackMaping": "\u0000\u0000\u0014\u0014((<<PP\u0000d",
+        "gameForceFeedbackFilter": 50,
+        "gameForceFeedbackReversal": false,
+        "gameForceFeedbackStrength": 100,
+        "gearJoltLevel": 2,
+        "initialSpeedDependentDamping": 0,
+        "maximumGameSteeringAngle": 1350,
+        "maximumSteeringAngle": 1350,
+        "maximumSteeringSpeed": 100,
+        "maximumTorque": 100,
+        "mechanicalDamper": 10,
+        "mechanicalFriction": 30,
+        "mechanicalSpringStrength": 0,
+        "naturalInertiaV2": 100,
+        "safeDrivingEnabled": false,
+        "safeDrivingMode": 2,
+        "setGameDampingValue": 50,
+        "setGameFrictionValue": 50,
+        "setGameInertiaValue": 50,
+        "setGameSpringValue": 100,
+        "softLimitGameForceStrength": 0,
+        "softLimitStiffness": 100,
+        "softLimitStrength": 100,
+        "speedDependentDamping": 0,
+        "version": 2
+    },
+    "deviceType": "Motor",
+    "devices": [
+        "R3"
+    ],
+    "gameId": -1,
+    "games": {
+        "56": {
+            "cars": [
+            ]
+        }
+    },
+    "id": "5c6c5642-33ea-42c6-bc48-0e71352ef65d",
+    "isOfficial": false,
+    "lastModified": "2026-03-12T03:10:29",
+    "name": "ac rally",
+    "tags": [
+        "R3",
+        "Assetto Corsa Rally"
+    ],
+    "version": 4
+}

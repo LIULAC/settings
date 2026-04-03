@@ -1,0 +1,58 @@
+{
+    "carModels": [
+    ],
+    "deviceParams": {
+        "constForceExtraMode": 10,
+        "equalizerGain1": 50,
+        "equalizerGain2": 60,
+        "equalizerGain3": 100,
+        "equalizerGain4": 50,
+        "equalizerGain5": 100,
+        "equalizerGain6": 0,
+        "forceFeedbackMaping": "\u0000\u0000\u0005\u0003((<<PP\u0000d",
+        "gameForceFeedbackFilter": 50,
+        "gameForceFeedbackReversal": false,
+        "gameForceFeedbackStrength": 90,
+        "gearJoltLevel": 1,
+        "initialSpeedDependentDamping": 0,
+        "maximumGameSteeringAngle": 540,
+        "maximumSteeringAngle": 540,
+        "maximumSteeringSpeed": 60,
+        "maximumTorque": 100,
+        "mechanicalDamper": 7,
+        "mechanicalFriction": 20,
+        "mechanicalSpringStrength": 0,
+        "naturalInertiaV2": 175,
+        "safeDrivingEnabled": false,
+        "safeDrivingMode": 2,
+        "setGameDampingValue": 50,
+        "setGameFrictionValue": 100,
+        "setGameInertiaValue": 50,
+        "setGameSpringValue": 90,
+        "softLimitGameForceStrength": 0,
+        "softLimitStiffness": 100,
+        "softLimitStrength": 100,
+        "speedDependentDamping": 0,
+        "version": 2
+    },
+    "deviceType": "Motor",
+    "devices": [
+        "R3"
+    ],
+    "gameId": -1,
+    "games": {
+        "1": {
+            "cars": [
+            ]
+        }
+    },
+    "id": "9ecf50e2-afb0-4c80-9310-84d94761f723",
+    "isOfficial": false,
+    "lastModified": "2026-03-01T21:09:22",
+    "name": "AC DRIFT ",
+    "tags": [
+        "R3",
+        "Assetto Corsa"
+    ],
+    "version": 4
+}
